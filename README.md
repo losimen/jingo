@@ -2,6 +2,12 @@
 
 Send a picture as sound, then watch it decode line by line. SSTV in the browser, with no backend.
 
+**Live demo: https://losimen.com/jingo/**
+
+<p align="center"><img src="docs/demo.gif" width="560" alt="Press play: the sound is decoded back into the picture, row by row"></p>
+
+<p align="center"><sub>The line is the sound. The picture above it is decoded from that sound as it plays (sped up 2.5x).</sub></p>
+
 jingo speaks Robot 36, a real SSTV mode: 320 by 240 in colour, in 36 seconds. What it plays can be
 read by other Robot 36 receivers, and it can read theirs. More about SSTV:
 https://www.sstv-handbook.com/
